@@ -313,6 +313,360 @@
           "place": "London, UK"
         },
         {
+          "slug": "the-blue-between-us",
+          "title": "The Blue Between Us",
+          "year": "2025",
+          "place": "Palermo, IT",
+          "description": "A story of two people, their connection and the little moments that make their time together special. Set against the beauty of the sea, this project captures love in its most natural form.",
+          "cover": "photos/portrait/the-blue-between-us/mx6clp11lb6at.jpg",
+          "photos": [
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6cl5yn997mk.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6cl5yn997mk_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 567376,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6cl6yk30paj.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6cl6yk30paj_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 652420,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6cl8t9jrq00.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6cl8t9jrq00_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 352250,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clbp8xpwxa.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clbp8xpwxa_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 281983,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clckspoydg.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clckspoydg_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 611542,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clhepr0eox.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clhepr0eox_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 489852,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6cleip7r16c.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6cleip7r16c_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 609529,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clie6yv4ed.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clie6yv4ed_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 601606,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6cljcikd4wz.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6cljcikd4wz_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 632101,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clfh305jol.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clfh305jol_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 424930,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6cln4q0ymfb.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6cln4q0ymfb_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 288127,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clp11lb6at.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clp11lb6at_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 393042,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clm6pi6zlu.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clm6pi6zlu_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 343787,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clo3a8cklu.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clo3a8cklu_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 564241,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clgftbtlq7.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clgftbtlq7_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 449982,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clpznw50av.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clpznw50av_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 340611,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clrwvqu9f5.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clrwvqu9f5_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 610415,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clsuzomhkd.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clsuzomhkd_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 416346,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6cltsl87677.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6cltsl87677_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 387018,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/the-blue-between-us/mx6clvpvfql0f.jpg",
+              "thumb": "photos/portrait/the-blue-between-us/mx6clvpvfql0f_t.jpg",
+              "w": 2400,
+              "h": 1600,
+              "tw": 900,
+              "th": 600,
+              "bytes": 668101,
+              "caption": ""
+            }
+          ]
+        },
+        {
+          "slug": "out-of-time",
+          "title": "Out of Time",
+          "year": "2026",
+          "description": "A study of contrast, identity and timeless beauty, exploring the relationship between contemporary expression and the traces of the past.",
+          "cover": "photos/portrait/out-of-time/mwp9oho8afrfn.jpg",
+          "photos": [
+            {
+              "src": "photos/portrait/out-of-time/mwp9o3x67h3r3.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9o3x67h3r3_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 639459,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9o46cxocbu.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9o46cxocbu_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 606385,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9oalo9inv5.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9oalo9inv5_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 590213,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9o3ouaz82h.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9o3ouaz82h_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 544437,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9oblnoozlu.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9oblnoozlu_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 354761,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9ofn9l1goi.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9ofn9l1goi_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 552818,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9ocl7qg4h2.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9ocl7qg4h2_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 367584,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9oho8afrfn.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9oho8afrfn_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 624051,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9odlzoffjy.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9odlzoffjy_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 470869,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9ognjj4xkn.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9ognjj4xkn_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 506310,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9o9ky2wzky.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9o9ky2wzky_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 688408,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9oiom5rsdh.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9oiom5rsdh_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 566093,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9ojpntz71b.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9ojpntz71b_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 616041,
+              "caption": ""
+            }
+          ],
+          "place": "London, UK"
+        },
+        {
           "slug": "amber",
           "title": "Amber",
           "year": "2026",
@@ -617,360 +971,6 @@
             }
           ],
           "place": "London, UK"
-        },
-        {
-          "slug": "out-of-time",
-          "title": "Out of Time",
-          "year": "2026",
-          "description": "A study of contrast, identity and timeless beauty, exploring the relationship between contemporary expression and the traces of the past.",
-          "cover": "photos/portrait/out-of-time/mwp9oho8afrfn.jpg",
-          "photos": [
-            {
-              "src": "photos/portrait/out-of-time/mwp9o3x67h3r3.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9o3x67h3r3_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 639459,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9o46cxocbu.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9o46cxocbu_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 606385,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9oalo9inv5.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9oalo9inv5_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 590213,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9o3ouaz82h.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9o3ouaz82h_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 544437,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9oblnoozlu.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9oblnoozlu_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 354761,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9ofn9l1goi.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9ofn9l1goi_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 552818,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9ocl7qg4h2.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9ocl7qg4h2_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 367584,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9oho8afrfn.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9oho8afrfn_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 624051,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9odlzoffjy.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9odlzoffjy_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 470869,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9ognjj4xkn.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9ognjj4xkn_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 506310,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9o9ky2wzky.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9o9ky2wzky_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 688408,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9oiom5rsdh.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9oiom5rsdh_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 566093,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9ojpntz71b.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9ojpntz71b_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 616041,
-              "caption": ""
-            }
-          ],
-          "place": "London, UK"
-        },
-        {
-          "slug": "the-blue-between-us",
-          "title": "The Blue Between Us",
-          "year": "2025",
-          "place": "Palermo, IT",
-          "description": "A story of two people, their connection and the little moments that make their time together special. Set against the beauty of the sea, this project captures love in its most natural form.",
-          "cover": "photos/portrait/the-blue-between-us/mx6clp11lb6at.jpg",
-          "photos": [
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6cl5yn997mk.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6cl5yn997mk_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 567376,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6cl6yk30paj.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6cl6yk30paj_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 652420,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6cl8t9jrq00.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6cl8t9jrq00_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 352250,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clbp8xpwxa.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clbp8xpwxa_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 281983,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clckspoydg.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clckspoydg_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 611542,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clhepr0eox.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clhepr0eox_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 489852,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6cleip7r16c.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6cleip7r16c_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 609529,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clie6yv4ed.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clie6yv4ed_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 601606,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6cljcikd4wz.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6cljcikd4wz_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 632101,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clfh305jol.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clfh305jol_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 424930,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6cln4q0ymfb.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6cln4q0ymfb_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 288127,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clp11lb6at.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clp11lb6at_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 393042,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clm6pi6zlu.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clm6pi6zlu_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 343787,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clo3a8cklu.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clo3a8cklu_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 564241,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clgftbtlq7.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clgftbtlq7_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 449982,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clpznw50av.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clpznw50av_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 340611,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clrwvqu9f5.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clrwvqu9f5_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 610415,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clsuzomhkd.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clsuzomhkd_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 416346,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6cltsl87677.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6cltsl87677_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 387018,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/the-blue-between-us/mx6clvpvfql0f.jpg",
-              "thumb": "photos/portrait/the-blue-between-us/mx6clvpvfql0f_t.jpg",
-              "w": 2400,
-              "h": 1600,
-              "tw": 900,
-              "th": 600,
-              "bytes": 668101,
-              "caption": ""
-            }
-          ]
         }
       ],
       "coverProject": "jane-austen",
