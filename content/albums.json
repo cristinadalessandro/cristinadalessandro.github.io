@@ -524,262 +524,6 @@
           ]
         },
         {
-          "slug": "out-of-time",
-          "title": "Out of Time",
-          "year": "2026",
-          "description": "A study of contrast, identity and timeless beauty, exploring the relationship between contemporary expression and the traces of the past.",
-          "cover": "photos/portrait/out-of-time/mwp9oho8afrfn.jpg",
-          "photos": [
-            {
-              "src": "photos/portrait/out-of-time/mwp9o3x67h3r3.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9o3x67h3r3_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 639459,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9o46cxocbu.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9o46cxocbu_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 606385,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9oalo9inv5.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9oalo9inv5_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 590213,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9o3ouaz82h.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9o3ouaz82h_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 544437,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9oblnoozlu.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9oblnoozlu_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 354761,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9ofn9l1goi.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9ofn9l1goi_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 552818,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9ocl7qg4h2.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9ocl7qg4h2_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 367584,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9oho8afrfn.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9oho8afrfn_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 624051,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9odlzoffjy.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9odlzoffjy_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 470869,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9ognjj4xkn.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9ognjj4xkn_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 506310,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9o9ky2wzky.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9o9ky2wzky_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 688408,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9oiom5rsdh.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9oiom5rsdh_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 566093,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/out-of-time/mwp9ojpntz71b.jpg",
-              "thumb": "photos/portrait/out-of-time/mwp9ojpntz71b_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 616041,
-              "caption": ""
-            }
-          ],
-          "place": "London, UK"
-        },
-        {
-          "slug": "amber",
-          "title": "Amber",
-          "year": "2026",
-          "description": "A studio portrait project exploring masculinity through a cinematic visual language. Warm tones, subtle expressions and an intimate atmosphere come together to create a series that moves between strength, vulnerability and character.",
-          "cover": "photos/portrait/amber/mwnz16ylsiit2.jpg",
-          "photos": [
-            {
-              "src": "photos/portrait/amber/mwnz13njto4bx.jpg",
-              "thumb": "photos/portrait/amber/mwnz13njto4bx_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 444009,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/amber/mwnz16a16qirm.jpg",
-              "thumb": "photos/portrait/amber/mwnz16a16qirm_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 169324,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/amber/mwnz14vjx7axo.jpg",
-              "thumb": "photos/portrait/amber/mwnz14vjx7axo_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 408327,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/amber/mwnz16pbue4x1.jpg",
-              "thumb": "photos/portrait/amber/mwnz16pbue4x1_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 212811,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/amber/mwnz14dwm3l5r.jpg",
-              "thumb": "photos/portrait/amber/mwnz14dwm3l5r_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 343573,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/amber/mwnz16ylsiit2.jpg",
-              "thumb": "photos/portrait/amber/mwnz16ylsiit2_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 227607,
-              "caption": "",
-              "featured": true
-            },
-            {
-              "src": "photos/portrait/amber/mwnz12n2u38y5.jpg",
-              "thumb": "photos/portrait/amber/mwnz12n2u38y5_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 331443,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/amber/mwnz17c2gkq9u.jpg",
-              "thumb": "photos/portrait/amber/mwnz17c2gkq9u_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 192064,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/amber/mwnz15ayhf5dl.jpg",
-              "thumb": "photos/portrait/amber/mwnz15ayhf5dl_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 371811,
-              "caption": ""
-            },
-            {
-              "src": "photos/portrait/amber/mwnz16hve9zwc.jpg",
-              "thumb": "photos/portrait/amber/mwnz16hve9zwc_t.jpg",
-              "w": 1600,
-              "h": 2400,
-              "tw": 600,
-              "th": 900,
-              "bytes": 190746,
-              "caption": ""
-            }
-          ],
-          "place": "London, UK"
-        },
-        {
           "slug": "sculptural-movement",
           "title": "Sculptural Movement",
           "year": "2026",
@@ -968,6 +712,262 @@
               "tw": 600,
               "th": 900,
               "bytes": 310750,
+              "caption": ""
+            }
+          ],
+          "place": "London, UK"
+        },
+        {
+          "slug": "amber",
+          "title": "Amber",
+          "year": "2026",
+          "description": "A studio portrait project exploring masculinity through a cinematic visual language. Warm tones, subtle expressions and an intimate atmosphere come together to create a series that moves between strength, vulnerability and character.",
+          "cover": "photos/portrait/amber/mwnz16ylsiit2.jpg",
+          "photos": [
+            {
+              "src": "photos/portrait/amber/mwnz13njto4bx.jpg",
+              "thumb": "photos/portrait/amber/mwnz13njto4bx_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 444009,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/amber/mwnz16a16qirm.jpg",
+              "thumb": "photos/portrait/amber/mwnz16a16qirm_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 169324,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/amber/mwnz14vjx7axo.jpg",
+              "thumb": "photos/portrait/amber/mwnz14vjx7axo_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 408327,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/amber/mwnz16pbue4x1.jpg",
+              "thumb": "photos/portrait/amber/mwnz16pbue4x1_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 212811,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/amber/mwnz14dwm3l5r.jpg",
+              "thumb": "photos/portrait/amber/mwnz14dwm3l5r_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 343573,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/amber/mwnz16ylsiit2.jpg",
+              "thumb": "photos/portrait/amber/mwnz16ylsiit2_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 227607,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/amber/mwnz12n2u38y5.jpg",
+              "thumb": "photos/portrait/amber/mwnz12n2u38y5_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 331443,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/amber/mwnz17c2gkq9u.jpg",
+              "thumb": "photos/portrait/amber/mwnz17c2gkq9u_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 192064,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/amber/mwnz15ayhf5dl.jpg",
+              "thumb": "photos/portrait/amber/mwnz15ayhf5dl_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 371811,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/amber/mwnz16hve9zwc.jpg",
+              "thumb": "photos/portrait/amber/mwnz16hve9zwc_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 190746,
+              "caption": ""
+            }
+          ],
+          "place": "London, UK"
+        },
+        {
+          "slug": "out-of-time",
+          "title": "Out of Time",
+          "year": "2026",
+          "description": "A study of contrast, identity and timeless beauty, exploring the relationship between contemporary expression and the traces of the past.",
+          "cover": "photos/portrait/out-of-time/mwp9oho8afrfn.jpg",
+          "photos": [
+            {
+              "src": "photos/portrait/out-of-time/mwp9o3x67h3r3.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9o3x67h3r3_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 639459,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9o46cxocbu.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9o46cxocbu_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 606385,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9oalo9inv5.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9oalo9inv5_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 590213,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9o3ouaz82h.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9o3ouaz82h_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 544437,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9oblnoozlu.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9oblnoozlu_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 354761,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9ofn9l1goi.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9ofn9l1goi_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 552818,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9ocl7qg4h2.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9ocl7qg4h2_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 367584,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9oho8afrfn.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9oho8afrfn_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 624051,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9odlzoffjy.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9odlzoffjy_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 470869,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9ognjj4xkn.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9ognjj4xkn_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 506310,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9o9ky2wzky.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9o9ky2wzky_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 688408,
+              "caption": ""
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9oiom5rsdh.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9oiom5rsdh_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 566093,
+              "caption": "",
+              "featured": true
+            },
+            {
+              "src": "photos/portrait/out-of-time/mwp9ojpntz71b.jpg",
+              "thumb": "photos/portrait/out-of-time/mwp9ojpntz71b_t.jpg",
+              "w": 1600,
+              "h": 2400,
+              "tw": 600,
+              "th": 900,
+              "bytes": 616041,
               "caption": ""
             }
           ],
